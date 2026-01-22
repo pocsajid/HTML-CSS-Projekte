@@ -1,0 +1,39 @@
+body{
+    background-image: url(../img/holz_bretter.png);
+    margin: 0px;
+    padding:0px;
+    color: whitesmoke;
+    }
+
+.logo {
+    background-image: url(../img/holz_header_blau.png);
+    background-color: #a2bada;
+    background-repeat:no-repeat;
+    width: 1024px;
+    margin:30px auto;
+    margin-bottom:30px;
+    height:300px;
+    padding:10px 10px 0px;
+    left: 10px;
+    top: 0px;
+    background-position-x: 10px;
+    background-position-y: 10px;
+
+}
+
+.typo{
+    width: 1004px;
+    position:absolute;
+    margin: 100px auto;
+    font-size: 40pt;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: aqua;
+    text-align: center;
+    
+}
+
+nav li a{
+    text-decoration: none;
+
+}

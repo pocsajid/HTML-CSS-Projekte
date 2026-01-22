@@ -1,0 +1,28 @@
+body{
+    background: url(Verkehr.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    margin: 0;
+    padding:0;
+    
+    }
+
+header{
+    font-size: 40pt;
+    text-align: center;
+    background:linear-gradient(180deg,#2c4565 33%, #809fc9 100%)
+
+}
+.verkehr{
+    display: block;
+    position: relative;
+    left: 50%;
+    background-color: chartreuse;
+    background-repeat: no-repeat;
+    
+    width: 295px;
+}
+
+.datum{
+    font-size: 18pt;
+}

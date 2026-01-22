@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+#ebene{
+    position: absolute;
+    top:0px;
+    left:0px;
+    height:50px ;
+    width: 50px;
+    background:red;
+    animation: lauf 6s ease-in-out infinite;
+    animation: lauf 15s duration timing-function delay iteration-count direction fill-mode;
+
+
+}
+
+
+
+@keyframes lauf{
+    0%{left: 0px;}
+    50%{left: 400px;}
+    70%{top:200px;}
+    80%{top:600px;}
+    100%{left: 0px;}
+}
+
+    </style>
+</head>
+<body>
+    <div id="ebene4"></div>
+    <div id="ebene3"></div>
+    <div id="ebene2"></div>
+    <div id="ebene"></div>
+</body>
+</html>

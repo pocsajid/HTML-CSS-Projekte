@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="mail.php" method="post" enctype="multipart/form-data"> <!-- Post: Ein befehl um Mails zu Öffen, Daten an den Server schicken. Übertragung 4 GB und mehr. Weieviel man Übertragen kann steht in php.ini. Daten nicht sichtbar. Methode get: Kann max 1024byte verschicken. Daten sind sichbar. Während dateinübertragen muss post und enctype="multipart/form-data" geschrieben werden. -->
+    <input type="text" name="vorname" required>  <!-- Fast alle formularen fangen mit input an, ein name ist zum Server übermittelt, nicht ID!, input hat verschiedene Arten, alle input felder sind text, nicht nummers. Name:variable den, der server aussuchen kann. -->
+        <p>
+            <label for="nname">Nachname:</label>
+            <input type="text" name="nname" id="nname" value="Hallo" required> <!--Value verschwindet nicht wenn reinschreiben, aber placeholder shcon-->
+        </p>
+
+        <p>
+            <label for="nick">Nickname:</label>
+            <input type="text" name="nick" id="nick" placeholder="Bitte gebe ein alias ein">
+        </p>
+        <p>
+            <input type="color"> <!--color box kann man mit javascript darstellen-->
+        </p>
+        <p>
+            <input type="radio" name="eins">
+            <input type="radio" name="eins">
+
+        </p>
+
+        <p>
+            <input type="date"> <!--datum -feld -->
+        </p>
+    <p>
+        <input type="submit" value="Senden"> <!-- value kann, den knob bescreibung wechseln.-->
+        
+    </p>
+    </form>
+
+</body>
+</html>

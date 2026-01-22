@@ -1,0 +1,126 @@
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abwesenheitsformular</title>
+    <style>
+
+header{
+
+    text-align: center;
+
+}
+
+img{
+    border:0 solid;
+    outline: none;
+
+}
+
+section{
+    margin: 0px auto;
+    width: 600px;
+    padding: 10px;
+    border:0;
+    box-shadow:0px 0px 20px 5px rgba(0,0,0,.6), 0px 0px 5px rgba(0,0,255,.9);
+    
+
+}
+label{
+    width:100px;
+    display:inline-block;
+    vertical-align: top;
+
+}
+
+/* Wenn wir den text,date,time formatieren wollen:*/
+input[type="text"], input[type="date"], input[type="time"]{
+    border: 0;
+    border-bottom: 1px solid;
+}
+.abstand{
+    
+    margin-right: 20px;
+}
+.ab2{
+    margin-left: 180px;
+}
+
+    </style>
+
+
+</head>
+<body>
+
+    <header>
+        <img src="scsi_logo.png" alt="scsi logo" width="80">
+        <h1>Abwesenheitsformular</h1>
+    </header>
+    
+    <main>
+
+        <article>
+                <section>
+                    <form action="" method="post" autocomplete="off" accept-charset="UTF-8"> <!--Vorgegebene schreibparameter-->
+                        <label for="vname">Vorname:</label>
+                        <input type="text" name="vname" id="vname" required placeholder="Bitte Vorname eingeben" autofocus>
+                        <span class="abstand"></span>
+                        <label for="nname">Nachname: </label>
+                        <input type="text" name="nname" id="nname" required placeholder="Bitte Nachname eingeben"><br>
+                        <p>
+                            <label for="grund">Grund: </label>
+                            <select name="grund" id="grund">
+
+                                <option value="Krank" style="background-color: brown;">Krank</option>
+                                <option value="Termin" style="background-color:green;">Termin</option>
+                                <option value="Sonstiges" style="background-color: aqua;">Katze ist Schwanger</option>
+                                <option value="0" selected disabled>Bitte auswählen!!!</option> <!--Standardmaßig selected und disabled-->
+                                                                              
+                            </select>
+
+
+                        </p>
+                        <p>
+                            <label for="besch">Beschreibung:</label>
+                            <input type="text" name="besch" id="besch">
+
+                        </p>
+                        <p>
+                            <label for="anf">Anfangsdatum: </label>
+                            <input type="date" name="anf" id="anf">
+
+                            <label for="anfz" class="ab2">Anfangszeit</label>
+                            <input type="time" name="anzeit" id="anfz">
+
+
+                        </p>
+                        <p>
+
+                            <label for="end">Enddatum: </label>
+                            <input type="date" name="end" id="end">
+                            <label for="endz" class="ab2">Endzeit</label>
+                            <input type="time" name="endz" id="endz">
+                        </p>
+
+                        <p>
+                            <label for="bem">Bemerkung: </label>
+                            <textarea name="bem" id="bem"></textarea>
+                        </p>
+                            <input type="submit" value="Tovabbitas">&nbsp;&nbsp;&nbsp;
+                            <input type="reset" value="reset">
+                    </form>
+
+                </section>
+        </article>
+
+
+
+
+
+
+
+        </form>
+
+    </main>
+</body>
+</html>

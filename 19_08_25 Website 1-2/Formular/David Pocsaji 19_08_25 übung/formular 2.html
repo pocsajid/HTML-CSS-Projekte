@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verkehr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Verkehr Vielfältigkeit</header>
+    <form action="mail.php" method="post" enctype="multipart/form-data"></form>
+<nav class="verkehr">
+<label for="modes">Was ist deine Lieblingsvehrkehr</label>
+<select name="vehrkehr" id="modes">
+  <option value="">Bus</option>
+  <option value="saab">Auto</option>
+  <option value="mercedes">Fahrrad</option>
+  <option value="audi">Motorrad</option>
+</select> <br>
+</nav> 
+
+<nav class="datum">
+<label for="datum">Wann ist dein Geburtstag?</label>
+<input type="datetime-local" name="datum" id="datum"><br>
+</nav>
+
+<p>Wie alt bist du?</p>
+<label for="jung">18-35</label>
+<input type="radio" name="alter" id="jung"><br>
+<label for="mittel">36-50</label>
+<input type="radio" name="alter" id="mittel"><br>
+<label for="alt">51-85</label>
+<input type="radio" name="alter" id="alt"><br>
+<label for="gestorben">Relikt</label>
+<input type="radio" name="alter" id="relikt"><br>
+
+<br>
+<input type="text" name="name" id="vorname" placeholder="Schreib dein Vorname" required autofocus>
+<input type="text" name="name" id="nname" placeholder="Schreib dein Nachname" required>
+
+<p>Wie zufrieden bist du mit Deutsche Bahn?</p>
+<input type="range">
+
+<input type="button">
+
+<input type="submit" value="Senden">
+
+
+
+
+
+</body>
+</html>

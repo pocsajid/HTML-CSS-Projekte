@@ -1,0 +1,33 @@
+#rahmen ul {
+    margin:0;
+    padding:0;
+    height:40px;
+    padding: 5px 0 0;
+}
+
+#rahmen ul li{
+    list-style: none; /*keine LI Style*/
+    float:left; /* Nebeneinander bringen*/
+    margin-right:10px;
+}
+
+
+#rahmen ul li a{
+    text-decoration: none; /* keine Link Decor*/
+    display:block; /* untergennante Block größe Zeigen*/
+    width:140px;
+    line-height:30px; /*Zeilengröße*/
+    text-transform: uppercase; /*Uppercase */
+    color: white;
+    letter-spacing:1.3px;/* wort abstand*/
+    text-align: center; 
+    background-color: #2c4565;
+    background:linear-gradient(180deg,#2c4565 33%, #809fc9 100%) /*degrees Anfang oben beim 0 und die Prozenten sind die Überlaufspunkten.*/
+
+
+}
+
+#rahmen ul li a:hover {
+background:linear-gradient(180deg,#809fc9 33%, #2c4565 100%); /* wir haben die 2 Farben getauscht*/
+border-top:1px solid aquamarine; /* Weitereffekt für Hover*/
+}

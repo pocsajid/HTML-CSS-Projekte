@@ -1,0 +1,65 @@
+@charset "utf-8";
+
+body{
+    background:#e8e8e8;
+
+
+}
+.label{
+    display: inline-flex;
+    align-items: center;
+    cursor:pointer;
+    color:#394a56;
+    animation: bewegen 20s ease infinite;
+    position: relative;
+    top:0px;
+    left: 0px;
+    
+   
+
+
+}
+
+       @keyframes bewegen{
+            0%{top: 0px; left:0px;}
+            25%{top:0px; left: 400px;transform: scale(100%,100%);}
+            50%{top:250px; left:400px;}
+            75%{top:250px; left:0px; rotate: 360deg; transform:scale(70%,70%);}
+            100%{top:0px; left:0px;}
+            
+        }
+
+.toogle1{
+    isolation:isolate;
+    position: relative;
+    height: 30px;
+    width: 60px;
+    border-radius:15px;
+    overflow: hidden;
+    box-shadow: -8px -4px 8px 0px #fff, 8px 4px 12px 0px #d1d9d6, 4px 4px 4px 0px #d1d9d6 inset, -4px -4px 4px 0px #fff inset;
+
+
+}
+.toogle-state{
+    display:none;
+
+}
+
+.indikator{
+    height: 100%;
+    width: 200%;
+    background: #3785c0;
+    border-radius: 15px;
+    transform: translate3d(-75%, 0, 0);
+    transition: transform zz cubic-bezier(0.85, 0.85, 0.18, 1.35);
+    box-shadow:-8px -4px 8px 0px #fff, 8px 4px 12px 0px #d1d9d6;
+
+
+
+
+}
+.toogle-state:checked ~ .indikator{
+    transform: translate3d(25%,0, 0);
+
+}
+

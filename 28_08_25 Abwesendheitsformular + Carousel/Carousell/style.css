@@ -1,0 +1,38 @@
+.dots {
+  background-color: #04AA6D; /* Green */
+  border: none;
+  color: white;
+  padding: 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 4px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.points{
+    position: absolute;
+    top: 500px;
+    left:300px;
+
+}
+
+.slider-track{
+    width: 50%;
+    overflow-x: auto;
+    margin:3em auto;
+    display: flex;
+    gap: 1em;
+}
+.card{
+    flex:0 0 20em;
+    height:12em;
+    background-color:slategrey;
+    padding:1em;
+    border-radius: .5em;
+    
+
+
+}

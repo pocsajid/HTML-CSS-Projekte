@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .klammer:after{
+            content:open-quote;
+        }
+        .klammer::before{
+            content:"<"
+            
+        }
+        .klammer{
+            cursor: pointer;
+        }
+        li{
+            background-color: darkcyan;
+            list-style: none;
+            width: 100px;
+        }
+
+        li:first-child{
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+
+        }
+        li:last-child{
+            border-radius: 0px 0px 10px 10px;
+        }
+
+        .box{
+            height: 150px;
+            background:rgb(87, 194, 101);
+            border:1px solid #000;
+            float:left;
+            padding: 20px;
+            margin: 0px 10px 10px 0px;
+            width: calc(100% / 6 - 10px);
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <p class="klammer">Hallo Welt!</p>
+   
+    <ul>
+        <li>Sonne</li>
+        <li>Sonne</li>
+        <li>Sonne</li>
+        <li>Sonne</li>
+        <li>Sonne</li>
+    </ul>
+
+    <div class="box">Hallo</div>
+    <div class="box">Hallo</div>
+    <div class="box">Hallo</div>
+    <div class="box">Hallo</div>
+    <div class="box">Hallo</div>
+    <div class="box">Hallo</div>
+
+
+</body>
+</html>
